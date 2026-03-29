@@ -1,0 +1,3603 @@
+{
+  "mod_elements": [
+    {
+      "name": "NoDeath",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "no_death",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/NoDeathProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Procedures/DeathSystem"
+    },
+    {
+      "name": "DEATH",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "death",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/potion/DEATHMobEffect.java"
+        ]
+      },
+      "path": "~/Effects/Effect"
+    },
+    {
+      "name": "DEATHPriNalozhieniiEffiekta",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "death_pri_nalozhienii_effiekta",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/DEATHPriNalozhieniiEffiektaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Effects/Procedures"
+    },
+    {
+      "name": "FirstZahod",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "first_zahod",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/FirstZahodProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Procedures/start"
+    },
+    {
+      "name": "UpdatePlayerHearts",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_player_hearts",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdatePlayerHeartsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Procedures/UpdatePlayer"
+    },
+    {
+      "name": "Home",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "home",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/HomeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Procedures/DeathSystem"
+    },
+    {
+      "name": "DEATHPriIstiechieniiEffiekta",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "death_pri_istiechienii_effiekta",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/DEATHPriIstiechieniiEffiektaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Effects/Procedures"
+    },
+    {
+      "name": "Hearts",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hearts",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/encorecraftmd/models/item/hearts.json",
+          "src/main/java/net/mcreator/encorecraftmd/item/HeartsItem.java"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/HeallingItems"
+    },
+    {
+      "name": "HeartsPriZaviershieniiIspolzovaniia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hearts_pri_zaviershienii_ispolzovaniia",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/HeartsPriZaviershieniiIspolzovaniiaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/GameItems/Procedures/IfElse"
+    },
+    {
+      "name": "FullHud",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "full_hud",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/FullHud.java"
+        ]
+      },
+      "path": "~/CustomCode"
+    },
+    {
+      "name": "Upgrade",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "upgrade",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpgradeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Procedures/UpgradeSystem"
+    },
+    {
+      "name": "ExpUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "exp_update",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/ExpUpdateProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Procedures/UpdatePlayer"
+    },
+    {
+      "name": "ProgressUp",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "progress_up",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/ProgressUp.java"
+        ]
+      },
+      "path": "~/CustomCode"
+    },
+    {
+      "name": "UpdateLvLs",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_lv_ls",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateLvLsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UpdateLvLUpgrade",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_lv_l_upgrade",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateLvLUpgradeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UpdateDeathNum",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_death_num",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateDeathNumProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UpdateMaxHearts",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_max_hearts",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateMaxHeartsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UpdatePoints",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_points",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdatePointsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "ItemTestikLvLup",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_testik_lv_lup",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/ItemTestikLvLupItem.java",
+          "src/main/resources/assets/encorecraftmd/models/item/item_testik_lv_lup.json"
+        ]
+      },
+      "path": "~/Items/TestItems"
+    },
+    {
+      "name": "EncoreCraftTables",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "encore_craft_tables",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/CreativeTable"
+    },
+    {
+      "name": "ItemTestikLvLupPriShchielchkiePKM",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_testik_lv_lup_pri_shchielchkie_pkm",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/ItemTestikLvLupPriShchielchkiePKMProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/TestItems"
+    },
+    {
+      "name": "StartServer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "start_server",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/StartServerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Procedures/start"
+    },
+    {
+      "name": "BHsmall",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_hsmall",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/BHsmallItem.java",
+          "src/main/resources/assets/encorecraftmd/models/item/b_hsmall.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/HeallingItems"
+    },
+    {
+      "name": "EncoreCraftItems",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "encore_craft_items",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/CreativeTable"
+    },
+    {
+      "name": "BHsmallPriZaviershieniiIspolzovaniia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_hsmall_pri_zaviershienii_ispolzovaniia",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BHsmallPriZaviershieniiIspolzovaniiaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/GameItems/Procedures/HealsProc"
+    },
+    {
+      "name": "BHnormal",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_hnormal",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/BHnormalItem.java",
+          "src/main/resources/assets/encorecraftmd/models/item/b_hnormal.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/HeallingItems"
+    },
+    {
+      "name": "BHnormalPriZaviershieniiIspolzovaniia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_hnormal_pri_zaviershienii_ispolzovaniia",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BHnormalPriZaviershieniiIspolzovaniiaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/GameItems/Procedures/HealsProc"
+    },
+    {
+      "name": "BHbig",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_hbig",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/encorecraftmd/models/item/b_hbig.json",
+          "src/main/java/net/mcreator/encorecraftmd/item/BHbigItem.java"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/HeallingItems"
+    },
+    {
+      "name": "BHbigPriZaviershieniiIspolzovaniia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_hbig_pri_zaviershienii_ispolzovaniia",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BHbigPriZaviershieniiIspolzovaniiaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/GameItems/Procedures/HealsProc"
+    },
+    {
+      "name": "BHlarge",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_hlarge",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/encorecraftmd/models/item/b_hlarge.json",
+          "src/main/java/net/mcreator/encorecraftmd/item/BHlargeItem.java"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/HeallingItems"
+    },
+    {
+      "name": "BHlargePriZaviershieniiIspolzovaniia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_hlarge_pri_zaviershienii_ispolzovaniia",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BHlargePriZaviershieniiIspolzovaniiaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/GameItems/Procedures/HealsProc"
+    },
+    {
+      "name": "DeathChoise2",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "death_choise_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/DeathChoise2Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Procedures/DeathSystem"
+    },
+    {
+      "name": "Hallucinations",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hallucinations",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/potion/HallucinationsMobEffect.java"
+        ]
+      },
+      "path": "~/Effects/Effect"
+    },
+    {
+      "name": "Bankomatic",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bankomatic",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/encorecraftmd/models/item/bankomatic.json",
+          "src/main/java/net/mcreator/encorecraftmd/block/BankomaticBlock.java",
+          "src/main/resources/assets/encorecraftmd/blockstates/bankomatic.json",
+          "src/main/resources/data/encorecraftmd/loot_tables/blocks/bankomatic.json",
+          "src/main/resources/assets/encorecraftmd/models/block/bankomatic.json"
+        ]
+      },
+      "path": "~/Blocks/Bankomat/Blocks"
+    },
+    {
+      "name": "BankomatikErrors",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bankomatik_errors",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/encorecraftmd/blockstates/bankomatik_errors.json",
+          "src/main/resources/assets/encorecraftmd/models/item/bankomatik_errors.json",
+          "src/main/resources/data/encorecraftmd/loot_tables/blocks/bankomatik_errors.json",
+          "src/main/resources/assets/encorecraftmd/models/block/bankomatik_errors.json",
+          "src/main/java/net/mcreator/encorecraftmd/block/BankomatikErrorsBlock.java"
+        ]
+      },
+      "path": "~/Blocks/Bankomat/Blocks"
+    },
+    {
+      "name": "BankomatikInterface",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bankomatik_interface",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/world/inventory/BankomatikInterfaceMenu.java",
+          "src/main/java/net/mcreator/encorecraftmd/client/gui/BankomatikInterfaceScreen.java"
+        ]
+      },
+      "path": "~/Interfaces/Bankomat"
+    },
+    {
+      "name": "BankomatikInterfaceKazhdyiTikPokaIntierfieisOtkryt",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bankomatik_interface_kazhdyi_tik_poka_intierfieis_otkryt",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BankomatikInterfaceKazhdyiTikPokaIntierfieisOtkrytProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/Bankomat/If-else"
+    },
+    {
+      "name": "BankomaticPriShchielchkiePKMPoBloku",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bankomatic_pri_shchielchkie_pkm_po_bloku",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BankomaticPriShchielchkiePKMPoBlokuProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Blocks/Bankomat/Procedures"
+    },
+    {
+      "name": "BankomatCommands",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bankomat_commands",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/BankomatCommandsCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Bankomat"
+    },
+    {
+      "name": "BankomatCommandProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bankomat_command_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BankomatCommandProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Bankomat"
+    },
+    {
+      "name": "BankomatikErrorsPriObnovlieniiTika",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bankomatik_errors_pri_obnovlienii_tika",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BankomatikErrorsPriObnovlieniiTikaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Blocks/Bankomat/Procedures"
+    },
+    {
+      "name": "CommandAddHearts",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_add_hearts",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandAddHeartsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Hearts"
+    },
+    {
+      "name": "CommandHeartAdd",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_heart_add",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommandHeartAddCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Heart"
+    },
+    {
+      "name": "CommandHeartDel",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_heart_del",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommandHeartDelCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Heart"
+    },
+    {
+      "name": "UpdatePlayersHearts",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_players_hearts",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdatePlayersHeartsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Updates"
+    },
+    {
+      "name": "CommandDelHearts",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_del_hearts",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandDelHeartsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Hearts"
+    },
+    {
+      "name": "CommandHeartInfo",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_heart_info",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommandHeartInfoCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Heart"
+    },
+    {
+      "name": "CommandInfoHearts",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_info_hearts",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandInfoHeartsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Hearts"
+    },
+    {
+      "name": "CommandHeartPlayer",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_heart_player",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommandHeartPlayerCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Heart"
+    },
+    {
+      "name": "CommandPlayerHeart",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_player_heart",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandPlayerHeartProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Hearts"
+    },
+    {
+      "name": "CommandCoinAdd",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_coin_add",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommandCoinAddCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Coin"
+    },
+    {
+      "name": "CommandCoinDel",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_coin_del",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommandCoinDelCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Coin"
+    },
+    {
+      "name": "CommandCoinInfo",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_coin_info",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommandCoinInfoCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Coin"
+    },
+    {
+      "name": "CommandHeartSet",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_heart_set",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommandHeartSetCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Heart"
+    },
+    {
+      "name": "CommandCoinSet",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_coin_set",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommandCoinSetCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Coin"
+    },
+    {
+      "name": "CommandHeartsSet",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_hearts_set",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandHeartsSetProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Hearts"
+    },
+    {
+      "name": "CommandCoinsAdd",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_coins_add",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandCoinsAddProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Coins"
+    },
+    {
+      "name": "EncoreCraftEconomic",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "encore_craft_economic",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/CreativeTable"
+    },
+    {
+      "name": "CommandCoinsDel",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_coins_del",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandCoinsDelProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Coins"
+    },
+    {
+      "name": "CommandCoinsSet",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_coins_set",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandCoinsSetProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Coins"
+    },
+    {
+      "name": "CommandCoinsInfo",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_coins_info",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandCoinsInfoProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Coins"
+    },
+    {
+      "name": "CommanCoinGet",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "comman_coin_get",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommanCoinGetCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Coin"
+    },
+    {
+      "name": "CommandCoinsGet",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_coins_get",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandCoinsGetProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Coins"
+    },
+    {
+      "name": "CommandCoinGet",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_coin_get",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommandCoinGetCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/Coin"
+    },
+    {
+      "name": "CommandCoinsGets",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_coins_gets",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandCoinsGetsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/Coins"
+    },
+    {
+      "name": "CooperCoin",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cooper_coin",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/encorecraftmd/models/item/cooper_coin.json",
+          "src/main/java/net/mcreator/encorecraftmd/item/CooperCoinItem.java"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/Coins"
+    },
+    {
+      "name": "IronCoin",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iron_coin",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/IronCoinItem.java",
+          "src/main/resources/assets/encorecraftmd/models/item/iron_coin.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/Coins"
+    },
+    {
+      "name": "GoldCoin",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gold_coin",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/encorecraftmd/models/item/gold_coin.json",
+          "src/main/java/net/mcreator/encorecraftmd/item/GoldCoinItem.java"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/Coins"
+    },
+    {
+      "name": "NetheriteCoin",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_coin",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/encorecraftmd/models/item/netherite_coin.json",
+          "src/main/java/net/mcreator/encorecraftmd/item/NetheriteCoinItem.java"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/Coins"
+    },
+    {
+      "name": "UpdateCooperCoin",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_cooper_coin",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateCooperCoinProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UpdateIronCoin",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_iron_coin",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateIronCoinProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UpdateGoldCoin",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_gold_coin",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateGoldCoinProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UpdateNetheriteCoin",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_netherite_coin",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateNetheriteCoinProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "Wallet",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wallet",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/client/screens/WalletOverlay.java"
+        ]
+      },
+      "path": "~/Interfaces/Wallet"
+    },
+    {
+      "name": "WalletSolver",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wallet_solver",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/WalletSolverProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/Wallet"
+    },
+    {
+      "name": "EffectsPositionChanger",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "effects_position_changer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/EffectsPositionChanger.java"
+        ]
+      },
+      "path": "~/CustomCode"
+    },
+    {
+      "name": "CommandSnyatieLvL",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_snyatie_lv_l",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/CommandSnyatieLvLCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/LvL"
+    },
+    {
+      "name": "CommandLvLexe",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_lv_lexe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandLvLexeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/LvL"
+    },
+    {
+      "name": "IfGod",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "if_god",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/IfGodProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Procedures/limitations"
+    },
+    {
+      "name": "SystemUpInterface",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "system_up_interface",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/world/inventory/SystemUpInterfaceMenu.java",
+          "src/main/java/net/mcreator/encorecraftmd/client/gui/SystemUpInterfaceScreen.java"
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL"
+    },
+    {
+      "name": "UpdateHPplayer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_h_pplayer",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateHPplayerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UpdateFoodplayer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_foodplayer",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateFoodplayerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UpdateNicknameplayer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_nicknameplayer",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateNicknameplayerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UpdateTRplayer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_t_rplayer",
+      "metadata": {
+        "return_type": "entity",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateTRplayerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "NOpenInterface",
+      "type": "keybind",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "n_open_interface",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/network/NOpenInterfaceMessage.java"
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Buttons"
+    },
+    {
+      "name": "IfHPplus",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "if_h_pplus",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/IfHPplusProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Buttons/if-else"
+    },
+    {
+      "name": "Plus1HP",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plus_1_hp",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/Plus1HPProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Buttons"
+    },
+    {
+      "name": "IfEffectDeath",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "if_effect_death",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/IfEffectDeathProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Buttons/if-else"
+    },
+    {
+      "name": "IfAttackPlus",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "if_attack_plus",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/IfAttackPlusProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Buttons/if-else"
+    },
+    {
+      "name": "Plus1Attack",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plus_1_attack",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/Plus1AttackProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Buttons"
+    },
+    {
+      "name": "UpdatePlusATK",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_plus_atk",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdatePlusATKProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "Plus1StamineParcool",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plus_1_stamine_parcool",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/Plus1StamineParcoolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Buttons"
+    },
+    {
+      "name": "IfParcool",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "if_parcool",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/IfParcoolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Buttons/if-else"
+    },
+    {
+      "name": "IfGoldHealth",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "if_gold_health",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/IfGoldHealthProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Buttons/if-else"
+    },
+    {
+      "name": "UpdateGoldHealth",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_gold_health",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateGoldHealthProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UsingItems",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "using_items",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UsingItemsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Parcool/NoUsing/Procedures"
+    },
+    {
+      "name": "Stopus",
+      "type": "keybind",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stopus",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/network/StopusMessage.java"
+        ]
+      },
+      "path": "~/Parcool/NoUsing/Buttons"
+    },
+    {
+      "name": "StopusPriNazhatiiKlavishi",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stopus_pri_nazhatii_klavishi",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/StopusPriNazhatiiKlavishiProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Parcool/NoUsing/Procedures"
+    },
+    {
+      "name": "MagicStick1PriZaviershieniiIspolzovaniia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magic_stick_1_pri_zaviershienii_ispolzovaniia",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/MagicStick1PriZaviershieniiIspolzovaniiaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Procedures"
+    },
+    {
+      "name": "MagicStick1",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magic_stick_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/MagicStick1Item.java",
+          "src/main/resources/assets/encorecraftmd/models/item/magic_stick_1.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Items"
+    },
+    {
+      "name": "Missile1",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "missile_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/entity/Missile1Entity.java"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Missile/MissileItem"
+    },
+    {
+      "name": "MissileItem1",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "missile_item_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/MissileItem1Item.java",
+          "src/main/resources/assets/encorecraftmd/models/item/missile_item_1.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Missile/ItemTextures"
+    },
+    {
+      "name": "UpdateMana",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_mana",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateManaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "UpdatePlayerMana",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_player_mana",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdatePlayerManaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Procedures/UpdatePlayer"
+    },
+    {
+      "name": "MaxManaSet",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "max_mana_set",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/MaxManaSetCommand.java"
+        ]
+      },
+      "path": "~/Procedures/ManaSystem/Mana"
+    },
+    {
+      "name": "MaxManaSetProc",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "max_mana_set_proc",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/MaxManaSetProcProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Procedures/ManaSystem/Mana"
+    },
+    {
+      "name": "IfManaPlus",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "if_mana_plus",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/IfManaPlusProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Buttons/if-else"
+    },
+    {
+      "name": "Plus1Mana",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "plus_1_mana",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/Plus1ManaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Buttons"
+    },
+    {
+      "name": "IfGives",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "if_gives",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/IfGivesProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Procedures/GiveItemPlayers"
+    },
+    {
+      "name": "ManaMax",
+      "type": "attribute",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mana_max",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Procedures/ManaSystem"
+    },
+    {
+      "name": "ECmana",
+      "type": "attribute",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "e_cmana",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Procedures/ManaSystem"
+    },
+    {
+      "name": "WeightMax",
+      "type": "attribute",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "weight_max",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Procedures/WeightSystem"
+    },
+    {
+      "name": "ECWeight",
+      "type": "attribute",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ec_weight",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Procedures/WeightSystem"
+    },
+    {
+      "name": "MagicStick2",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magic_stick_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/MagicStick2Item.java",
+          "src/main/resources/assets/encorecraftmd/models/item/magic_stick_2.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Items"
+    },
+    {
+      "name": "MagicStick2PriZaviershieniiIspolzovaniia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "magic_stick_2_pri_zaviershienii_ispolzovaniia",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/MagicStick2PriZaviershieniiIspolzovaniiaProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Procedures"
+    },
+    {
+      "name": "MissileItem2",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "missile_item_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/MissileItem2Item.java",
+          "src/main/resources/assets/encorecraftmd/models/item/missile_item_2.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Missile/ItemTextures"
+    },
+    {
+      "name": "MissileItem3",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "missile_item_3",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/MissileItem3Item.java",
+          "src/main/resources/assets/encorecraftmd/models/item/missile_item_3.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Missile/ItemTextures"
+    },
+    {
+      "name": "MissileItem4",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "missile_item_4",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/encorecraftmd/models/item/missile_item_4.json",
+          "src/main/java/net/mcreator/encorecraftmd/item/MissileItem4Item.java"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Missile/ItemTextures"
+    },
+    {
+      "name": "MissileItem5",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "missile_item_5",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/encorecraftmd/models/item/missile_item_5.json",
+          "src/main/java/net/mcreator/encorecraftmd/item/MissileItem5Item.java"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Missile/ItemTextures"
+    },
+    {
+      "name": "MissileItem6",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "missile_item_6",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/MissileItem6Item.java",
+          "src/main/resources/assets/encorecraftmd/models/item/missile_item_6.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Missile/ItemTextures"
+    },
+    {
+      "name": "Missile2",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "missile_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/entity/Missile2Entity.java"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/MagicStick/Missile/MissileItem"
+    },
+    {
+      "name": "BottleManaSmall",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bottle_mana_small",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/BottleManaSmallItem.java",
+          "src/main/resources/assets/encorecraftmd/models/item/bottle_mana_small.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/ManaItems"
+    },
+    {
+      "name": "BMsmallPri",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_msmall_pri",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BMsmallPriProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/GameItems/Procedures/ManaProc"
+    },
+    {
+      "name": "BMnormalPri",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_mnormal_pri",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BMnormalPriProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/GameItems/Procedures/ManaProc"
+    },
+    {
+      "name": "BottleManaNormal",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bottle_mana_normal",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/BottleManaNormalItem.java",
+          "src/main/resources/assets/encorecraftmd/models/item/bottle_mana_normal.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/ManaItems"
+    },
+    {
+      "name": "BottleManaBig",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bottle_mana_big",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/BottleManaBigItem.java",
+          "src/main/resources/assets/encorecraftmd/models/item/bottle_mana_big.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/ManaItems"
+    },
+    {
+      "name": "BottleManaLarge",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bottle_mana_large",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/item/BottleManaLargeItem.java",
+          "src/main/resources/assets/encorecraftmd/models/item/bottle_mana_large.json"
+        ]
+      },
+      "path": "~/Items/GameItems/Items/ManaItems"
+    },
+    {
+      "name": "BMbigPri",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_mbig_pri",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BMbigPriProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/GameItems/Procedures/ManaProc"
+    },
+    {
+      "name": "BMlargePri",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "b_mlarge_pri",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/BMlargePriProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/GameItems/Procedures/ManaProc"
+    },
+    {
+      "name": "WeightSystem",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "weight_system",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/WeightSystem.java"
+        ]
+      },
+      "path": "~/CustomCode"
+    },
+    {
+      "name": "SetLvL",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "set_lv_l",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/command/SetLvLCommand.java"
+        ]
+      },
+      "path": "~/Commands/Commands/setCustomLvL"
+    },
+    {
+      "name": "CommandSetLvl",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_set_lvl",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/CommandSetLvlProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures/SetCustomLvL"
+    },
+    {
+      "name": "FoodBooster",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "food_booster",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/FoodBooster.java"
+        ]
+      },
+      "path": "~/CustomCode"
+    },
+    {
+      "name": "NOpenInterfacePriNazhatiiKlavishi",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "n_open_interface_pri_nazhatii_klavishi",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/NOpenInterfacePriNazhatiiKlavishiProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Interfaces/SystemUpLvL/Procedures"
+    },
+    {
+      "name": "UpdateLvLd",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_lv_ld",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateLvLdProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "WitherSpawnDef",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wither_spawn_def",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/WitherSpawnDefProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/TestPoligone/Procedures"
+    },
+    {
+      "name": "IfWitherDeath",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "if_wither_death",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/IfWitherDeathProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/TestPoligone/Procedures"
+    },
+    {
+      "name": "UpdateIsWither",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_is_wither",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateIsWitherProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "Testikda",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "testikda",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/client/screens/TestikdaOverlay.java"
+        ]
+      },
+      "path": "~/TestPoligone"
+    },
+    {
+      "name": "TimerForWitherlife",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "timer_for_witherlife",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/TimerForWitherlifeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/TestPoligone/Procedures"
+    },
+    {
+      "name": "IsWitherPunch",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "is_wither_punch",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/IsWitherPunchProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/TestPoligone/Procedures"
+    },
+    {
+      "name": "UpdateWeightSystem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_weight_system",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/UpdateWeightSystemProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Interfaces/ProceduresUpdates"
+    },
+    {
+      "name": "NoPunchPleese",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "no_punch_pleese",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/NoPunchPleeseProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Procedures/TestProc"
+    },
+    {
+      "name": "PriNajatiiJ",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pri_najatii_j",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/PriNajatiiJProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Procedures/TestProc"
+    },
+    {
+      "name": "J",
+      "type": "keybind",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "j",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/network/JMessage.java"
+        ]
+      },
+      "path": "~/Procedures/TestProc"
+    },
+    {
+      "name": "RegenPlayer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "regen_player",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/encorecraftmd/procedures/RegenPlayerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/TestPoligone/Procedures/RegenProcedures"
+    },
+    {
+      "name": "RegenplayerWithHit",
+      "type": "gamerule",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "regenplayer_with_hit",
+      "metadata": {
+        "files": [],
+        "type": "logic"
+      },
+      "path": "~/TestPoligone/Procedures/RegenProcedures"
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "bankomatIsOpen",
+      "type": "logic",
+      "scope": "world",
+      "value": "false"
+    },
+    {
+      "name": "CooperCoin",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "CooperCoin_str",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "death_num",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0.0"
+    },
+    {
+      "name": "death_num_str",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "errors",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "GoldCoin",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "GoldCoin_str",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "IronCoin",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "IronCoin_str",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "LVL",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "1.0"
+    },
+    {
+      "name": "LvLstr",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "max_hearts",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "10.0"
+    },
+    {
+      "name": "max_hearts_str",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "name_check_player",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "NetheriteCoin",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "NetheriteCoin_str",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "Point",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0.0"
+    },
+    {
+      "name": "Point_str",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "randomize",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "temp_hearts",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "upgrade_lvl",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "upgrade_lvl_d",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "upgrade_lvl_str",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "god",
+      "type": "logic",
+      "scope": "player_persistent",
+      "value": "false"
+    },
+    {
+      "name": "lvl_str",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "hp_str",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": ""
+    },
+    {
+      "name": "AttackNum",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "StaminaRecoverNum",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "StaminaMaxHPnum",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "using",
+      "type": "logic",
+      "scope": "player_persistent",
+      "value": "true"
+    },
+    {
+      "name": "ManaNum",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "MaxStamina",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "300.0"
+    },
+    {
+      "name": "StaminaRecover",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "5.0"
+    },
+    {
+      "name": "HPMaxNum",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "isWither",
+      "type": "logic",
+      "scope": "world",
+      "value": "false"
+    },
+    {
+      "name": "timerWither",
+      "type": "number",
+      "scope": "world",
+      "value": "500.0"
+    },
+    {
+      "name": "isPunch",
+      "type": "logic",
+      "scope": "player_persistent",
+      "value": "true"
+    }
+  ],
+  "sound_elements": [
+    {
+      "name": "ranked_up_normal",
+      "files": [
+        "ranked_up_normal"
+      ],
+      "category": "music",
+      "subtitle": ""
+    }
+  ],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.encorecraftmd.b_hnormal": "Bottle Healing Normal",
+      "gamerule.regenplayerWithHit.description": "При любом ранении вы будете регенерировать",
+      "gui.encorecraftmd.bankomatik_interface.input": "10",
+      "item.encorecraftmd.bottle_mana_big": "Bottle Mana Big",
+      "gui.encorecraftmd.system_up_interface.tooltip_uvielichivaiet_maksimalnoie_zdorov": "Увеличивает максимальное здоровье +2 хп",
+      "gui.encorecraftmd.system_up_interface.tooltip_uvielichivaiet_uron_blizhniei_ataki": "Увеличивает урон ближней атаки +0.2 хп",
+      "item.encorecraftmd.item_testik_lv_lup": "Testik LvL+",
+      "gui.encorecraftmd.system_up_interface.label_hp": "Max HP",
+      "gui.encorecraftmd.system_up_interface.button_10_mn": "+10 MN",
+      "gui.encorecraftmd.system_up_interface.button_25_stm": "+25 STM",
+      "item.encorecraftmd.item_testik_lv_lup.description_0": "+1 LvL",
+      "gui.encorecraftmd.system_up_interface.label_attack": "Attack",
+      "attribute.encorecraftmd.mana_max": "mana_max",
+      "gui.encorecraftmd.system_up_interface.button_1hp": "+1HP",
+      "item.encorecraftmd.netherite_coin": "Netherite Coin",
+      "gui.encorecraftmd.bankomatik_interface.label_bankomat": "Bankomat",
+      "item.encorecraftmd.b_hlarge": "Large",
+      "gui.encorecraftmd.chek_player.button_zakliuchit": "ЗАКЛЮЧИТЬ",
+      "item.encorecraftmd.gold_coin": "Gold Coin",
+      "gui.encorecraftmd.chek_player.label_empty": "vcscvx",
+      "gui.encorecraftmd.bankomatik_interface.label_coins": "Coins:",
+      "item.encorecraftmd.b_hsmall.description_0": "+ 4 HP",
+      "gui.encorecraftmd.system_up_interface.label_mana": "Mana",
+      "gui.encorecraftmd.bankomatik_interface.button_hd": "HD",
+      "key.encorecraftmd.stopus": "Stopus",
+      "item.encorecraftmd.bottle_mana_normal.description_0": "+25 MP",
+      "block.encorecraftmd.bankomatik_errors": "Bankomatik",
+      "item.encorecraftmd.bottle_mana_normal": "Bottle Mana Normal",
+      "gui.encorecraftmd.chek_player.label_coin_type": "Coin Type",
+      "item.encorecraftmd.b_hbig.description_0": "+ 20 HP",
+      "gui.encorecraftmd.bankomatik_interface.iron": "",
+      "key.encorecraftmd.n_open_interface": "System Upgrade Interface",
+      "item.encorecraftmd.bottle_mana_large": "Bottle Mana Large",
+      "item.encorecraftmd.cooper_coin": "Cooper Coin",
+      "item.encorecraftmd.missile_item_5": "Missile Item 5",
+      "item.encorecraftmd.missile_item_6": "Missile Item 6",
+      "item.encorecraftmd.missile_item_3": "Missile Item 3",
+      "item_group.encorecraftmd.encore_craft_tables": "Encore Craft Test",
+      "item.encorecraftmd.missile_item_4": "Missile Item 4",
+      "item.encorecraftmd.missile_item_1": "Missile Item 1",
+      "item.encorecraftmd.missile_item_2": "Missile Item 2",
+      "item.encorecraftmd.bottle_mana_small.description_0": "+10 MP",
+      "item.encorecraftmd.b_hnormal.description_0": "+10 HP",
+      "gui.encorecraftmd.system_up_interface.button_stamina": "+Stamina",
+      "gui.encorecraftmd.bankomatik_interface.button_empty": "-\u003e",
+      "item.encorecraftmd.b_hbig": "Bottle Healing Big",
+      "gui.encorecraftmd.system_up_interface.label_speed": "Speed",
+      "gui.encorecraftmd.bankomatik_interface.tooltip_popolnieniie": "Пополнение",
+      "gui.encorecraftmd.system_up_interface.tooltip_uvielichivaiet_staminu_na_20_k_mak": "Увеличивает стамину на +20 к максимальному и +5 к восстановлению",
+      "item.encorecraftmd.magic_stick_1": "Magic Stick 1",
+      "item.encorecraftmd.magic_stick_2": "Magic Stick 2",
+      "gui.encorecraftmd.bankomatik_interface.cooper": "",
+      "gui.encorecraftmd.system_up_interface.label_pod_effiektom_smierti": " под эффектом смерти!",
+      "gui.encorecraftmd.system_up_interface.button_hp": "+1 HP",
+      "item.encorecraftmd.bottle_mana_small": "Bottle Mana Small",
+      "gui.encorecraftmd.system_up_interface.button_1_atk": "+1 ATK",
+      "gui.encorecraftmd.chek_player.coins": "100",
+      "attribute.encorecraftmd.ec_weight": "weight",
+      "item_group.encorecraftmd.encore_craft_items": "Encore Craft Items",
+      "gui.encorecraftmd.bankomatik_interface.gold": "",
+      "effect.encorecraftmd.death": "DEATH",
+      "item.encorecraftmd.bottle_mana_large.description_0": "+100 MP",
+      "gui.encorecraftmd.bankomatik_interface.tooltip_sniatiie": "Снятие",
+      "item.encorecraftmd.b_hsmall": "Bottle Healing Small",
+      "gui.encorecraftmd.system_up_interface.label_p": "P:",
+      "subtitles.ranked_up_normal": "",
+      "attribute.encorecraftmd.weight_max": "max_weight",
+      "gui.encorecraftmd.system_up_interface.button_1_speed": "+1 Speed",
+      "gui.encorecraftmd.system_up_interface.label_uwu": "UwU",
+      "item.encorecraftmd.iron_coin": "Iron Coin",
+      "key.encorecraftmd.j": "J",
+      "gui.encorecraftmd.system_up_interface.label_d": "D:",
+      "gui.encorecraftmd.system_up_interface.label_proc_update_lv_ls": "",
+      "gui.encorecraftmd.system_up_interface.label_prokachka_niedostupna_pod_effiektom": "Прокачка недоступна",
+      "gamerule.regenplayerWithHit": "Регенерация при получении урона",
+      "gui.encorecraftmd.chek_player.label_coins": "Coins",
+      "effect.encorecraftmd.hallucinations": "Hallucinations",
+      "item.encorecraftmd.hearts": "Hearts",
+      "item_group.encorecraftmd.encore_craft_economic": "Encore Craft Economic",
+      "gui.encorecraftmd.system_up_interface.button_02_sp": "+0.1 SP",
+      "block.encorecraftmd.bankomatic": "Bankomatic",
+      "gui.encorecraftmd.chek_player.coin_type": "cooper",
+      "item.encorecraftmd.b_hlarge.description_0": "+50 HP",
+      "gui.encorecraftmd.system_up_interface.button_2_hp": " +2 HP",
+      "gui.encorecraftmd.chek_player.label_name": "Name",
+      "gui.encorecraftmd.system_up_interface.label_stamina": "Stamina",
+      "item.encorecraftmd.bottle_mana_big.description_0": "+50 MP",
+      "attribute.encorecraftmd.e_cmana": "mana_ec"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Procedures",
+        "children": [
+          {
+            "name": "limitations",
+            "children": []
+          },
+          {
+            "name": "start",
+            "children": []
+          },
+          {
+            "name": "WeightSystem",
+            "children": []
+          },
+          {
+            "name": "GiveItemPlayers",
+            "children": []
+          },
+          {
+            "name": "UpgradeSystem",
+            "children": []
+          },
+          {
+            "name": "UpdatePlayer",
+            "children": []
+          },
+          {
+            "name": "DeathSystem",
+            "children": []
+          },
+          {
+            "name": "ManaSystem",
+            "children": [
+              {
+                "name": "Mana",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "TestProc",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Effects",
+        "children": [
+          {
+            "name": "Effect",
+            "children": []
+          },
+          {
+            "name": "Procedures",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Items",
+        "children": [
+          {
+            "name": "TestItems",
+            "children": []
+          },
+          {
+            "name": "GameItems",
+            "children": [
+              {
+                "name": "Items",
+                "children": [
+                  {
+                    "name": "Coins",
+                    "children": []
+                  },
+                  {
+                    "name": "HeallingItems",
+                    "children": []
+                  },
+                  {
+                    "name": "MagicStick",
+                    "children": [
+                      {
+                        "name": "Items",
+                        "children": []
+                      },
+                      {
+                        "name": "Procedures",
+                        "children": []
+                      },
+                      {
+                        "name": "Missile",
+                        "children": [
+                          {
+                            "name": "ItemTextures",
+                            "children": []
+                          },
+                          {
+                            "name": "MissileItem",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "ManaItems",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "name": "Procedures",
+                "children": [
+                  {
+                    "name": "IfElse",
+                    "children": []
+                  },
+                  {
+                    "name": "HealsProc",
+                    "children": []
+                  },
+                  {
+                    "name": "ManaProc",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Interfaces",
+        "children": [
+          {
+            "name": "ProceduresUpdates",
+            "children": []
+          },
+          {
+            "name": "Bankomat",
+            "children": [
+              {
+                "name": "Procedures",
+                "children": []
+              },
+              {
+                "name": "If-else",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Wallet",
+            "children": []
+          },
+          {
+            "name": "SystemUpLvL",
+            "children": [
+              {
+                "name": "Procedures",
+                "children": []
+              },
+              {
+                "name": "Buttons",
+                "children": [
+                  {
+                    "name": "if-else",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "CustomCode",
+        "children": []
+      },
+      {
+        "name": "CreativeTable",
+        "children": []
+      },
+      {
+        "name": "Commands",
+        "children": [
+          {
+            "name": "Commands",
+            "children": [
+              {
+                "name": "Bankomat",
+                "children": []
+              },
+              {
+                "name": "Coin",
+                "children": []
+              },
+              {
+                "name": "Heart",
+                "children": []
+              },
+              {
+                "name": "LvL",
+                "children": []
+              },
+              {
+                "name": "setCustomLvL",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Procedures",
+            "children": [
+              {
+                "name": "Updates",
+                "children": []
+              },
+              {
+                "name": "Bankomat",
+                "children": []
+              },
+              {
+                "name": "Hearts",
+                "children": []
+              },
+              {
+                "name": "Coins",
+                "children": []
+              },
+              {
+                "name": "LvL",
+                "children": []
+              },
+              {
+                "name": "SetCustomLvL",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blocks",
+        "children": [
+          {
+            "name": "Bankomat",
+            "children": [
+              {
+                "name": "Procedures",
+                "children": []
+              },
+              {
+                "name": "Blocks",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Parcool",
+        "children": [
+          {
+            "name": "NoUsing",
+            "children": [
+              {
+                "name": "Buttons",
+                "children": []
+              },
+              {
+                "name": "Procedures",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "TestPoligone",
+        "children": [
+          {
+            "name": "Procedures",
+            "children": [
+              {
+                "name": "RegenProcedures",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "encorecraftmd",
+    "modName": "EncoreCraft",
+    "version": "1.0.0",
+    "description": "By EncoreCraft Team",
+    "author": "M0nstr1k",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [
+      "tetra_libs",
+      "pehkui"
+    ],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.encorecraftmd"
+  },
+  "mcreatorVersion": 202400452410
+}

@@ -1,0 +1,10 @@
+{
+  "ranked_up_normal": {
+    "sounds": [
+      {
+        "name": "encorecraftmd:ranked_up_normal",
+        "stream": true
+      }
+    ]
+  }
+}
